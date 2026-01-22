@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Heritage Finance</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- SAFETY FIX: Never allow content to be invisible by default -->
+    <style>
+        /* Content is visible even if JS fails */
+        .reveal {
+            opacity: 1;
+            transform: none;
+        }
+    </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="logo">Heritage Finance</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Solutions</a>
+        <a href="#calculator">Calculator</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+    <div class="hero-overlay">
+        <div class="hero-content">
+            <h1>Financial Solutions Built on Trust</h1>
+            <p>Personal, Home, and Business Loans with Integrity</p>
+            <button onclick="scrollToCalculator()">Estimate Your EMI</button>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="services reveal">
+    <h2>Our Financial Offerings</h2>
+
+    <div class="service-grid">
+        <div class="service-card">
+            <img src="images/personal-loan.jpg" alt="Personal Loan">
+            <h3>Personal Loans</h3>
+            <p>Flexible and discreet personal financing tailored to your needs.</p>
+        </div>
+
+        <div class="service-card">
+            <img src="images/home-loan.jpg" alt="Home Loan">
+            <h3>Home Loans</h3>
+            <p>Stable, long-term solutions for confident home ownership.</p>
+        </div>
+
+        <div class="service-card">
+            <img src="images/business-loan.jpg" alt="Business Loan">
+            <h3>Business Loans</h3>
+            <p>Strategic capital support for sustainable business growth.</p>
+        </div>
+    </div>
+</section>
+
+<!-- EMI CALCULATOR -->
+<section id="calculator" class="calculator reveal">
+    <h2>EMI Calculator</h2>
+
+    <div class="calculator-box">
+        <label>Loan Amount (₹)</label>
+        <input type="number" id="amount" placeholder="Enter loan amount">
+
+        <label>Annual Interest Rate (%)</label>
+        <input type="number" id="rate" placeholder="Enter interest rate">
+
+        <label>Tenure (Years)</label>
+        <input type="number" id="time" placeholder="Enter tenure">
+
+        <button onclick="calculateEMI()">Calculate EMI</button>
+        <p id="result"></p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact reveal">
+    <h2>Contact Us</h2>
+    <p>Email: advisory@heritagefinance.com</p>
+    <p>Phone: +91 90000 12345</p>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© 2026 Heritage Finance. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
